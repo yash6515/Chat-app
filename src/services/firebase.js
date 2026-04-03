@@ -34,15 +34,6 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // ⚠️ IMPORTANT: Replace these with YOUR Firebase project credentials
 // You get these from Firebase Console → Project Settings → Your Apps → Web App
-const firebaseConfig = {
-  apiKey: "AIzaSyD51iX6OxaLcGJnqs7zHJlgrTCcPMuvUu0",
-  authDomain: "moblie-app-41bc7.firebaseapp.com",
-  projectId: "moblie-app-41bc7",
-  storageBucket: "moblie-app-41bc7.firebasestorage.app",
-  messagingSenderId: "586543961245",
-  appId: "1:586543961245:web:aa41510dc253554a9b7074",
-  measurementId: "G-MGBDEHKLWB"
-};
 
 /**
  * Initialize Firebase App
